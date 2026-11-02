@@ -2,28 +2,31 @@
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;font-family:Inter,system-ui,sans-serif;font-size:17px;line-height:1.6;color:var(--text);background:var(--bg)}
-h1,h2,h3,.btn,.mark{font-family:Montserrat,system-ui,sans-serif}
+h1,h2,h3,.btn{font-family:Montserrat,system-ui,sans-serif}
+h1,h2,h3{text-transform:uppercase}
 a{color:inherit}
 .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
 .top{background:var(--black);color:#fff}
 .bar{display:flex;justify-content:space-between;align-items:center;padding-top:14px;padding-bottom:14px}
-.mark{font-weight:800;font-size:18px}
-.mark small{font-weight:600;color:var(--gold);margin-left:8px;font-size:13px;letter-spacing:.08em;text-transform:uppercase}
+.mark{display:block;line-height:0}
+.mark img{height:56px;width:auto}
 .phone{text-decoration:none;font-weight:600;color:var(--gold)}
-.hero{background:var(--black);color:#fff;padding:56px 0 64px}
-.eyebrow{color:var(--gold);font-weight:600;text-transform:uppercase;letter-spacing:.1em;font-size:13px;margin:0 0 12px}
-h1{font-size:clamp(32px,6vw,52px);line-height:1.1;margin:0 0 20px;font-weight:800;max-width:18ch}
+.hero{background:var(--black);color:#fff;padding:48px 0 64px}
+.hero-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center}
+.hero-photo{width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;border-radius:8px;border:3px solid var(--gold)}
+.eyebrow{color:var(--gold);font-weight:800;text-transform:uppercase;letter-spacing:.15em;font-size:12px;margin:0 0 14px}
+h1{font-size:clamp(34px,6vw,56px);line-height:1;margin:0 0 20px;font-weight:800}
 .lead{font-size:19px;max-width:60ch;color:#e8e8e8;margin:0 0 28px}
 .cta{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:24px}
 .btn{display:inline-block;padding:14px 22px;border:2px solid var(--gold);color:var(--gold);text-decoration:none;font-weight:700;border-radius:6px}
 .btn.primary{background:var(--gold);color:var(--black)}
 .btn:hover{background:var(--orange);border-color:var(--orange);color:var(--black)}
 .tag{color:var(--wolf);margin:0;font-size:15px}
-h2{font-size:clamp(24px,4vw,32px);margin:48px 0 24px;font-weight:700}
+h2{font-size:clamp(24px,4vw,34px);margin:48px 0 24px;font-weight:800;line-height:1.1}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px}
 .card{display:flex;flex-direction:column;border:1px solid var(--wolf);border-radius:8px;padding:20px;text-decoration:none;background:#fff}
 .card:hover{border-color:var(--black);box-shadow:0 4px 14px rgba(0,0,0,.08)}
-.card h3{margin:0 0 8px;font-size:18px}
+.card h3{margin:0 0 8px;font-size:16px;font-weight:800;letter-spacing:.02em;line-height:1.2}
 .card p{margin:0 0 16px;color:var(--muted);font-size:15px;flex:1}
 .card span{font-weight:600;border-bottom:3px solid var(--gold);align-self:flex-start}
 .band{background:#f4f4f4;margin-top:48px;padding-bottom:40px}
@@ -31,8 +34,16 @@ h2{font-size:clamp(24px,4vw,32px);margin:48px 0 24px;font-weight:700}
 .places{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:12px}
 .places a{display:inline-block;padding:10px 18px;background:#fff;border:1px solid var(--wolf);border-radius:999px;text-decoration:none;font-weight:500}
 .places a:hover{background:var(--gold);border-color:var(--gold)}
+.about{display:grid;grid-template-columns:200px 1fr;gap:32px;align-items:center;margin-top:48px}
+.about img{width:200px;height:200px;object-fit:cover;border-radius:50%;border:3px solid var(--gold)}
+.about h2{margin-top:0}
 .about p{max-width:65ch}
+.proof{margin-top:56px}
+.proof-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+.proof-grid img{width:100%;height:auto;border-radius:8px}
+.proof h2{margin-top:0}
 .about a{text-decoration-color:var(--gold);text-decoration-thickness:3px}
 footer{background:var(--black);color:var(--wolf);margin-top:56px;padding:32px 0;font-size:14px}
 footer a{color:#fff}
+@media(max-width:760px){.hero-grid,.proof-grid{grid-template-columns:1fr}.hero-photo{aspect-ratio:4/3;order:-1}.about{grid-template-columns:1fr}.about img{width:140px;height:140px}.mark img{height:44px}}
 @media(max-width:480px){body{font-size:16px}.hero{padding:40px 0 48px}.btn{width:100%;text-align:center}}
